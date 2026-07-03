@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Digital Marketer & Content Creator</title>
+    <style>
+        :root {
+            --navy: #001f3f;
+            --gold: #FFD700;
+            --white: #ffffff;
+            --light-gray: #f4f4f4;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { line-height: 1.6; color: #333; }
+        
+        /* Navigation */
+        nav { background: var(--navy); color: var(--white); padding: 1rem 5%; display: flex; justify-content: space-between; position: sticky; top: 0; z-index: 1000; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav a { color: var(--white); text-decoration: none; font-weight: bold; }
+
+        /* Hero */
+        .hero { height: 80vh; background: var(--navy); color: var(--white); display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 10%; }
+        .hero img { width: 200px; height: 200px; border-radius: 50%; border: 5px solid var(--gold); margin-bottom: 20px; object-fit: cover; }
+        
+        /* Sections */
+        section { padding: 80px 10%; }
+        h2 { text-align: center; margin-bottom: 40px; color: var(--navy); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: var(--light-gray); padding: 20px; border-left: 5px solid var(--gold); }
+        
+        /* Button */
+        .btn { display: inline-block; padding: 10px 25px; background: var(--gold); color: var(--navy); text-decoration: none; font-weight: bold; border-radius: 5px; margin-top: 20px; }
+
+        @media (max-width: 768px) { nav { flex-direction: column; text-align: center; } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div>Portfolio</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div>
+        <img src="Screenshot_20260703_011135_Facebook.jpg" alt="Profile Photo">
+        <h1>Digital Marketer & Content Creator</h1>
+        <p>Strategic Marketing | Visual Storytelling | Brand Growth</p>
+        <a href="#contact" class="btn">Work With Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a versatile Digital Marketer with 4 years of experience and a Content Creator with 6 years of experience. I specialize in building brands through strategic digital marketing, compelling content creation, and visual storytelling. My expertise spans across social media management, brand strategy, SEO, graphic design, video production, scriptwriting, blogging, and TV show hosting.</p>
+</section>
+
+<section id="experience" style="background: var(--light-gray);">
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>Minhaj Technologies & Almalik Dishes</h3>
+        <p>Current: Head of Digital Marketing & Strategies</p>
+    </div>
+    <div class="card" style="margin-top: 15px;">
+        <h3>Hopelink Technologies Limited (2023–2024)</h3>
+        <p>Content Creator & Head of Digital Marketing</p>
+    </div>
+    <div class="card" style="margin-top: 15px;">
+        <h3>Ahadi Cooperation (2023)</h3>
+        <p>Content Creator & Digital Marketer (Konnect Brand portfolio)</p>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Services Offered</h2>
+    <div class="grid">
+        <div class="card"><h4>Digital Strategy</h4><p>Data-driven marketing roadmaps.</p></div>
+        <div class="card"><h4>Content Creation</h4><p>High-quality video & scriptwriting.</p></div>
+        <div class="card"><h4>Social Media</h4><p>Management & Audience Growth.</p></div>
+        <div class="card"><h4>Brand Development</h4><p>Visual storytelling & design.</p></div>
+    </div>
+</section>
+
+<section id="contact" style="text-align: center;">
+    <h2>Contact</h2>
+    <p>Let's collaborate on your next project!</p>
+    <a href="#" class="btn">Download CV</a>
+</section>
+
+</body>
+</html>
